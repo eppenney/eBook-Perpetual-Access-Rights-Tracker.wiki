@@ -1,5 +1,5 @@
 # Introduction
-Welcome to the eBook Perpetual Access Rights Tracker! This application serves as a comprehensive tool for managing and navigating eBook data, facilitating efficient searches, exporting results, and configuring settings tailored to your preferences. Whether you're a user seeking specific eBook information or an administrator managing files and settings, this guide will assist you in maximizing the utility of the app.
+Welcome to the eBook Perpetual Access Rights Tracker! This application serves as a comprehensive tool for managing and navigating eBook perpetual access rights. The application features many convenient options related to local data management, exporting, and configuring settings tailored to your preferences. Whether you're a user seeking specific eBook information or an administrator managing files and settings, this guide will assist you in maximizing the utility of the app.
 
 # Using the App
 ## [Performing a Search](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/wiki/Help-%E2%80%90-Performing-a-Search)
