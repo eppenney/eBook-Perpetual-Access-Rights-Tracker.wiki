@@ -1,5 +1,5 @@
 # Overview
-* The application’s main purpose is to search for eBooks. To perform a search, the user enters information in one or more search boxes, and clicks the “Search” button below. 
+* The application’s main purpose is to search for eBooks. To perform a search, the user enters information in one or more search boxes, and clicks the “Search” button located below. 
 * The user can search for eBooks by their title, ISBN number, or OCN number by selecting the appropriate type from the dropdown menu on the right hand side of each search box. 
 * The user can add up to 6 search boxes with the +/- buttons, and can indicate what field they wish to search for in each. Each of these search boxes are connected with an OR statement, meaning it will return all the results that meet at least one of the search criteria. 
 * A successful search will move the user to the results display, where they can browse and export the results. 
