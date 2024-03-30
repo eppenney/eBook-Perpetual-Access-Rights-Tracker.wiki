@@ -1,12 +1,12 @@
 # Using the App
 ## [Performing a Search](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/wiki/Help-%E2%80%90-Performing-a-Search)
-> Click to learn more about how to perform searches, including multiple text fields, searching by title, eISBN, and OCN, and special characters!
+> Click to learn more about how to perform searches, including multiple text fields, searching by title, eISBN, and OCN, and special characters.
 
 ## [Exporting Results](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/wiki/Help-%E2%80%90-Exporting)
-> Click to learn more about how to export your search results!
+> Click to learn more about how to export your search results.
 
 ## [Uploading Files](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/wiki/Help-%E2%80%90-Uploading-Local-Files)
-> Click to learn more about how to upload your own files to the database. 
+> Click to learn more about how to upload your own files to the database, how to manage local files, and how to manage custom institutions. 
 
 # Resources
 ## End-user Documentation
