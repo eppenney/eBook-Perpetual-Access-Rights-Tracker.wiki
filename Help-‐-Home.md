@@ -8,6 +8,9 @@
 ## [Uploading Files](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/wiki/Help-%E2%80%90-Uploading-Local-Files)
 > Click to learn more about how to upload your own files to the database, how to manage local files, and how to manage custom institutions. 
 
+## [Settings](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/wiki/Help-%E2%80%90-Settings)
+> Click to learn more about the settings options available within the application. 
+
 # Resources
 ## End-user Documentation
 https://docs.google.com/document/d/1B9tGon1OXvCBvJBOfalo51qaheueuNEGSFl19rCmFAg/edit?usp=sharing
