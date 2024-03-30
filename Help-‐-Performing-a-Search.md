@@ -1,5 +1,5 @@
 The application’s main purpose is to search for eBooks. To perform a search, the user enters information in one or more search boxes, and clicks the “Search” button located below. 
-> All search types must be exact matches to display in the search results. That means that if you search for “Science”, only books titled exactly “Science” will appear. See [special characters](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/wiki/Help-%E2%80%90-Performing-a-Search/_edit#special-characters) for details on wildcards.
+> All search types must be exact matches to display in the search results. That means that if you search for “Science”, only books titled exactly “Science” will appear. See [special characters](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/wiki/Help-%E2%80%90-Performing-a-Search/_edit#special-characters) for details on more advanced searches.
 
 ## Search Types
 The user can search for eBooks by their title, ISBN number, or OCN number by selecting the appropriate type from the dropdown menu on the right hand side of each search box.
