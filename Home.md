@@ -16,8 +16,17 @@ Welcome to the eBook Perpetual Access Rights Tracker! This application serves as
 
 # Resources
 ## End-user Documentation
-https://docs.google.com/document/d/1B9tGon1OXvCBvJBOfalo51qaheueuNEGSFl19rCmFAg/edit?usp=sharing
+[End User Documentation PDF](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/blob/aa31daf1c390d20cdd0c99ba67095c0902ec1376/Documentation/End%20User%20Documentation.pdf)
+
+[End User Documentation DOCX](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/blob/aa31daf1c390d20cdd0c99ba67095c0902ec1376/Documentation/End%20User%20Documentation.docx)
 
 ## Technical Documentation
-https://docs.google.com/document/d/1ALt1tkTJPsKzrn0Sjf4eeByUAjPenhE8cLXnmDUUzE8/edit?usp=sharing
+[Technical Documentation PDF](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/blob/aa31daf1c390d20cdd0c99ba67095c0902ec1376/Documentation/USER%20MANUAL.pdf)
+
+[Technical Documentation DOCX](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/blob/aa31daf1c390d20cdd0c99ba67095c0902ec1376/Documentation/USER%20MANUAL.docx)
+
+## Testing Log
+[Testing Log PDF](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/blob/aa31daf1c390d20cdd0c99ba67095c0902ec1376/Documentation/Testing%20Log.pdf)
+
+[Testing Log DOCX](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/blob/aa31daf1c390d20cdd0c99ba67095c0902ec1376/Documentation/Testing%20Log.docx)
 
