@@ -30,3 +30,7 @@ Welcome to the eBook Perpetual Access Rights Tracker! This application serves as
 
 [Testing Log DOCX](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/blob/aa31daf1c390d20cdd0c99ba67095c0902ec1376/Documentation/Testing%20Log.docx)
 
+## Technical Road Map
+[Technical Road Map PDF](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/blob/main/Documentation/Technical%20road%20map.pdf)
+
+[Technical Road Map DOCX](https://github.com/eppenney/eBook-Perpetual-Access-Rights-Tracker/blob/main/Documentation/Technical%20road%20map.docx)
